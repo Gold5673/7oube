@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Love Story | Abdo & Daoo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Amiri&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="screen1" class="screen active">
+        <div class="login-container">
+            <div class="heart-pulse">Abdo & Daoo</div>
+            <h2 class="title-glow">اكــتــبـي الــبــاســورد 💜</h2>
+            <input type="password" id="passInput" placeholder="Enter Password">
+            <button onclick="checkPass()">دخول</button>
+            <p id="error" class="error-msg">الباسورد غلط يا قمر!</p>
+        </div>
+    </div>
+
+    <div id="screen2" class="screen beach-bg">
+        <div class="overlay">
+            <div class="scroll-container">
+                <h3>الـمــغــنــي الـمـفـضــــل لــيــنــا</h3>
+                <div class="frame-glow">
+                    <img src="singer.jpg" alt="Singer">
+                </div>
+
+                <h3 style="margin-top: 30px;">Special Video</h3>
+                <div class="frame-glow video-box">
+                    <video controls>
+                        <source src="video.mp4" type="video/mp4">
+                    </video>
+                </div>
+                
+                <p class="love-text">بحبك يا اغلي واحدة عرفتها</p>
+                <audio controls class="custom-audio">
+                    <source src="music.mp3" type="audio/mpeg">
+                </audio>
+
+                <button class="nav-btn" onclick="nextScreen('screen3')">تعالي لصفحة تانية ➔</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="screen3" class="screen beach-bg">
+        <div class="overlay">
+            <h3>لـحظاتنا سوا 💜</h3>
+            <div class="gallery-grid">
+                <img src="love1.jpg" class="gallery-item">
+                <img src="love2.jpg" class="gallery-item">
+                <img src="love3.jpg" class="gallery-item">
+            </div>
+            <button class="nav-btn" onclick="nextScreen('screen4')">آخر حاجة بقا ➔</button>
+        </div>
+    </div>
+
+    <div id="screen4" class="screen beach-bg">
+        <div class="overlay">
+            <div class="message-box">
+                <div id="typewriter" class="typing-text"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
